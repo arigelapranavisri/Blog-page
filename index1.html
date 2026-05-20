@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Simple Blog Page</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* Reset Default Styles */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body Styling */
+        body{
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            padding: 20px;
+        }
+
+        /* Header Styling */
+        header{
+            text-align: center;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+
+        header h1{
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        header p{
+            font-size: 18px;
+        }
+
+        /* Blog Container */
+        .blog-container{
+            max-width: 1000px;
+            margin: auto;
+            display: grid;
+            gap: 25px;
+        }
+
+        /* Blog Card Styling */
+        .blog-post{
+            background-color: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+
+            /* Hover Effect */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .blog-post:hover{
+            transform: translateY(-8px);
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Blog Title */
+        .blog-post h2{
+            color: #0077cc;
+            margin-bottom: 10px;
+        }
+
+        /* Author and Date */
+        .post-info{
+            color: gray;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        /* Blog Description */
+        .blog-post p{
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* Read More Button */
+        .read-more{
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 18px;
+            background-color: #0077cc;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+        }
+
+        .read-more:hover{
+            background-color: #005fa3;
+        }
+
+        /* Footer */
+        footer{
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #222;
+            color: white;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>My Blog Page</h1>
+        <p>Welcome to my simple static blog website</p>
+    </header>
+
+    <!-- Blog Posts Section -->
+    <section class="blog-container">
+
+        <!-- Blog Post 1 -->
+        <div class="blog-post">
+            <h2>Introduction to Cybersecurity</h2>
+
+            <!-- Author and Date -->
+            <div class="post-info">
+                By Arigela Pranavi Sri | May 20, 2026
+            </div>
+
+            <!-- Description / Summary -->
+            <p>
+                Cybersecurity helps protect computer systems, networks, and data from cyber attacks. 
+                It is one of the fastest-growing technology fields and offers exciting career opportunities 
+                for students interested in ethical hacking and digital safety.
+            </p>
+
+            <a href="#" class="read-more">Read More</a>
+        </div>
+
+        <!-- Blog Post 2 -->
+        <div class="blog-post">
+            <h2>Benefits of Learning Web Development</h2>
+
+            <!-- Author and Date -->
+            <div class="post-info">
+                By Arigela Pranavi Sri | May 18, 2026
+            </div>
+
+            <!-- Description / Summary -->
+            <p>
+                Web development allows students to create websites and applications using HTML, CSS, 
+                and JavaScript. It improves creativity, problem-solving skills, and helps build strong 
+                technical knowledge for future software careers.
+            </p>
+
+            <a href="#" class="read-more">Read More</a>
+        </div>
+
+        <!-- Blog Post 3 -->
+        <div class="blog-post">
+            <h2>Tips to Become a Better Programmer</h2>
+
+            <!-- Author and Date -->
+            <div class="post-info">
+                By Arigela Pranavi Sri | May 15, 2026
+            </div>
+
+            <!-- Description / Summary -->
+            <p>
+                To become a better programmer, practice coding regularly, build mini projects, 
+                learn debugging techniques, and stay consistent. Continuous learning and hands-on 
+                practice are the keys to success in programming.
+            </p>
+
+            <a href="#" class="read-more">Read More</a>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Simple Blog Page | Designed by Arigela Pranavi Sri</p>
+    </footer>
+
+</body>
+</html>
